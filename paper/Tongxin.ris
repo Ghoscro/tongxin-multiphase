@@ -2,15 +2,18 @@ TY  - UNPB
 AU  - Yang, Wenyu
 TI  - Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches?
 PY  - 2026
-DA  - 2026/12/13
-ET  - Discussion paper 1.3
-UR  - https://github.com/Ghoscro/tongxin-multiphase
-N1  - Author byline Wenyu.Yang/Micker. Chinese title 同心多相：数字主体分叉之后，谁来兑现承诺？ Interactive reader: https://ghoscro.github.io/tongxin-multiphase/
+DA  - 2026/12/14
+ET  - v2.0.1 (Discussion paper, Reference Protocol & 720-Trial Empirical Benchmark)
+PB  - Zenodo
+DO  - 10.5281/zenodo.25165228
+UR  - https://doi.org/10.5281/zenodo.25165228
+N1  - Author byline Wenyu.Yang/Micker. Chinese title 同心多相：数字主体分叉之后，谁来兑现承诺？ Source: https://github.com/Ghoscro/tongxin-multiphase | Interactive reader: https://ghoscro.github.io/tongxin-multiphase/
 LA  - English
 LA  - Chinese
 KW  - Tongxin Multiphase
 KW  - personal identity
 KW  - joint commitment
 KW  - digital memory
+KW  - federated memory
 KW  - reciprocity
 ER  - 

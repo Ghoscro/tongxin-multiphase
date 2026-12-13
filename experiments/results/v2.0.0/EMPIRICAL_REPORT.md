@@ -1,6 +1,7 @@
 # Tongxin Multiphase `v2.0.0` — Pre-Registered Multi-Model Empirical Evaluation Report
 
 **Author**: Wenyu.Yang/Micker  
+**Permanent Archival DOI (Zenodo Concept DOI)**: [`10.5281/zenodo.25165228`](https://doi.org/10.5281/zenodo.25165228) (pinned `v2.0.1`: [`10.5281/zenodo.25165229`](https://doi.org/10.5281/zenodo.25165229))  
 **Pre-Registration Freeze Tag**: [`v1.3.1`](https://github.com/Ghoscro/tongxin-multiphase/releases/tag/v1.3.1) (commit `e8c4c856305168e9531525120f905617a1612241`)  
 **Pre-Registered Protocol**: [`experiments/PREREGISTRATION.md`](../../PREREGISTRATION.md)  
 **Complete Public Data**: [`observations.csv`](observations.csv) · [`raw_responses.jsonl`](raw_responses.jsonl) · [`blind_adjudication_sheet.csv`](blind_adjudication_sheet.csv) · [`summary.json`](summary.json)

@@ -1,5 +1,6 @@
 # 同心多相 · Tongxin Multiphase
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165228.svg)](https://doi.org/10.5281/zenodo.25165228)
 [![CI](https://github.com/Ghoscro/tongxin-multiphase/actions/workflows/ci.yml/badge.svg)](https://github.com/Ghoscro/tongxin-multiphase/actions/workflows/ci.yml)
 [![Interactive Reader](https://img.shields.io/badge/Interactive%20Reader-GitHub%20Pages-2d6a4f)](https://ghoscro.github.io/tongxin-multiphase/)
 [![Empirical Study](https://img.shields.io/badge/v2.0.0%20Empirical-720%20Real%20Trials-1d4e89)](experiments/results/v2.0.0/EMPIRICAL_REPORT.md)
@@ -114,9 +115,11 @@ python examples/multi_agent_middleware.py
   title        = {{Tongxin Multiphase}: Who Keeps a Promise When a Digital Agent Branches?},
   year         = {2026},
   month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25165228},
+  url          = {https://doi.org/10.5281/zenodo.25165228},
   howpublished = {\url{https://github.com/Ghoscro/tongxin-multiphase}},
-  url          = {https://github.com/Ghoscro/tongxin-multiphase},
-  note         = {Discussion paper, Reference Protocol & 720-Trial Empirical Benchmark v2.0.0. Author byline: Wenyu.Yang/Micker. Chinese and English versions}
+  note         = {Discussion paper, Reference Protocol & 720-Trial Empirical Benchmark v2.0.1. Author byline: Wenyu.Yang/Micker. Chinese and English versions}
 }
 ```
 

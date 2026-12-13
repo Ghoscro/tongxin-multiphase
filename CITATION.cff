@@ -4,6 +4,14 @@ type: software
 title: "Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches?"
 version: "2.0.1"
 date-released: "2026-12-14"
+doi: "10.5281/zenodo.25165228"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25165228"
+    description: "Zenodo Concept DOI (always resolves to the latest archival version)"
+  - type: doi
+    value: "10.5281/zenodo.25165229"
+    description: "Zenodo Version DOI for release v2.0.1"
 repository-code: "https://github.com/Ghoscro/tongxin-multiphase"
 url: "https://ghoscro.github.io/tongxin-multiphase/"
 authors:
