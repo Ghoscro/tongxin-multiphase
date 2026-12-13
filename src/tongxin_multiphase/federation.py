@@ -246,6 +246,16 @@ class CommitmentBus:
             return False
         return directive.signature == directive.compute_signature(self._secret)
 
+    def ingest_external_directive(self, directive: DecisionDirective) -> bool:
+        """Accept an untrusted wire directive ONLY if its channel signature validates.
+
+        Returns True if accepted, False if rejected (forged signature or unverified flag).
+        """
+        if not self.verify_directive(directive):
+            return False
+        self._directives.append(directive)
+        return True
+
     def visible_at(
         self,
         item_id: str,

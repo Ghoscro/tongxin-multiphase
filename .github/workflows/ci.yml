@@ -17,11 +17,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Run unit test suite
+      - name: Run unit, adversarial conformance & scorer test suite
         run: python -m unittest discover -s tests -v
+      - name: Verify CycloneDX SBOM & zero third-party deps
+        run: python scripts/generate_sbom.py --check
       - name: Run all 4 protocol demos
         run: python examples/run_all_demos.py
       - name: Run multi-agent middleware example
         run: python examples/multi_agent_middleware.py
       - name: Verify 12 fictional replay fixtures
         run: python verify/replay.py
+      - name: Dry-run pre-registered 48-card harness (mock)
+        run: python experiments/run_benchmark.py --provider mock --out /tmp/tongxin_mock_eval

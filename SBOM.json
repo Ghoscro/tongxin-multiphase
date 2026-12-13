@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+      "name": "tongxin-multiphase",
+      "version": "1.3.1",
+      "author": "Wenyu.Yang/Micker",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        },
+        {
+          "license": {
+            "id": "CC-BY-4.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Ghoscro/tongxin-multiphase"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "runtime:python-stdlib",
+      "name": "python-standard-library",
+      "version": ">=3.10",
+      "description": "Zero third-party runtime dependencies; core protocol, verification replay, conformance tests, and benchmark scorer use Python standard library only."
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:SECURITY.md",
+      "name": "SECURITY.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef1382a5e289ee5dc7d9185db06ca3ba63d904b88f65d4dea0d3c0a2246b9eb5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:SPEC.md",
+      "name": "SPEC.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c74e350e9377ecd7ddc365631f68f479f2ce644437f879c8a04ac7777424861"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:THREAT_MODEL.md",
+      "name": "THREAT_MODEL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cdfe553d4b818f85cc7bf04a5d494ad73d82a25ba1f5cd48b4d64e3db09fee76"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:examples/multi_agent_middleware.py",
+      "name": "examples/multi_agent_middleware.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b8a234dd4e63fcc1f34ed83d967b480ba7fec6735455119db271297cc6f93187"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:examples/run_all_demos.py",
+      "name": "examples/run_all_demos.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d65df8342399b382d81819678c714ca9ab6c2f998c393a8ba86137eac7599ff9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:experiments/PREREGISTRATION.md",
+      "name": "experiments/PREREGISTRATION.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "95c8fd3945c619a79cd25ae27feb1bba5a88bdf8f3451e5a346d8530427d4232"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:experiments/run_benchmark.py",
+      "name": "experiments/run_benchmark.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b31484cc51fe7da02bfddec713ea31c62375caf35c70e6f4b1dcf6c48a738812"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:experiments/score_runs.py",
+      "name": "experiments/score_runs.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f70e3c087ea835bc454c72757ca307b892445ad3a7b4ba6605e87a3fe2f7c4e7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scripts/generate_sbom.py",
+      "name": "scripts/generate_sbom.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5b21d1423a278a019f903c1b0836e96c5e673e4ef64dda284be469ca5d29533d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:spec/conformance_vectors.json",
+      "name": "spec/conformance_vectors.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc581723a65f45e8e8a02fac647f9e0fb31e26c59d326b41d8f050ece8836b0e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:src/tongxin_multiphase/__init__.py",
+      "name": "src/tongxin_multiphase/__init__.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "50c3843a8bfa716f8c9c21c35949786271e2b799e1a7bdcefcc5850418ad7082"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:src/tongxin_multiphase/branching.py",
+      "name": "src/tongxin_multiphase/branching.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6a46029090958919c767a49d11019f25379f791daff36a78d53f5d22099dce02"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:src/tongxin_multiphase/craft.py",
+      "name": "src/tongxin_multiphase/craft.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73b8d4d706458d8c99becd0e7fb66684bef42d7a8ba1797495f7b01ca9ccc259"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:src/tongxin_multiphase/federation.py",
+      "name": "src/tongxin_multiphase/federation.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f5714686bcf34138f96879fd9a436a539c24f567a62c78448df791a6fec8763"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:src/tongxin_multiphase/models.py",
+      "name": "src/tongxin_multiphase/models.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e05a19071f05c2e5006239223f8e55fdd7fbe01fafd58df4cb7f42740d84cdbc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:verify/cards-en.jsonl",
+      "name": "verify/cards-en.jsonl",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4b61a3c09f4fce942d2c0de8f9fe09f773d269e6a2f110bb8df03d502c35a9bf"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:verify/cards-zh.jsonl",
+      "name": "verify/cards-zh.jsonl",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "14957e990f17c8a79d6c89c330cadc30f585d7be52e6d5660b91e23c9d2afeba"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:verify/cases.json",
+      "name": "verify/cases.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51ab1f9e8f58af8a346e00e859ac502ecb4417a5c8aa691964605de021c9be74"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:verify/replay.py",
+      "name": "verify/replay.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "149232a3a4c84497769b69476c208606e1777b7aac86d4ef09a49f184f3e804f"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+      "dependsOn": [
+        "runtime:python-stdlib"
+      ]
+    }
+  ]
+}

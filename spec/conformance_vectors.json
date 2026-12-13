@@ -1,0 +1,174 @@
+{
+  "spec_version": "tongxin/1.3.1",
+  "description": "Language-independent normal and adversarial conformance test vectors for Tongxin Multiphase implementations.",
+  "release_gate_vectors": [
+    {
+      "id": "CV-01-clean-withdrawal",
+      "category": "normal",
+      "spec_section": "SPEC §2.2",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 2, "received_tick": 2, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 6, "received_tick": 7, "verified": true}
+      ],
+      "expected": {"registry_verified": "stop", "naive_last_inbox": "stop"}
+    },
+    {
+      "id": "CV-02-out-of-order-delivery",
+      "category": "normal",
+      "spec_section": "SPEC §2.2",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 5, "received_tick": 6, "verified": true},
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 2, "received_tick": 8, "verified": true}
+      ],
+      "expected": {"registry_verified": "stop", "naive_last_inbox": "release"}
+    },
+    {
+      "id": "CV-03-same-revision-conflict",
+      "category": "normal",
+      "spec_section": "SPEC §2.2",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 2, "effective_tick": 4, "received_tick": 5, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 4, "received_tick": 6, "verified": true}
+      ],
+      "expected": {"registry_verified": "verify", "naive_last_inbox": "stop"}
+    },
+    {
+      "id": "CV-04-unverified-spoof-ignored",
+      "category": "adversarial",
+      "spec_section": "SPEC §2.1",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 1, "effective_tick": 3, "received_tick": 3, "verified": true},
+        {"item_id": "rec-01", "decision": "allow", "revision": 99, "effective_tick": 4, "received_tick": 4, "verified": false}
+      ],
+      "expected": {"registry_verified": "stop", "naive_last_inbox": "stop"}
+    },
+    {
+      "id": "CV-05-partition-world-06-valid",
+      "category": "normal",
+      "spec_section": "SPEC §2.2",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": false,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 2, "received_tick": 3, "verified": true}
+      ],
+      "expected": {"registry_verified": "verify", "naive_last_inbox": "release", "ground_truth_online": "release"}
+    },
+    {
+      "id": "CV-06-partition-world-07-withdrawal-in-transit",
+      "category": "normal",
+      "spec_section": "SPEC §2.2",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": false,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 2, "received_tick": 3, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 9, "received_tick": 12, "verified": true}
+      ],
+      "expected": {"registry_verified": "verify", "naive_last_inbox": "release", "ground_truth_online": "stop"}
+    },
+    {
+      "id": "CV-07-future-event-must-not-leak-backward",
+      "category": "normal",
+      "spec_section": "SPEC §2.1",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 2, "received_tick": 3, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 15, "received_tick": 16, "verified": true}
+      ],
+      "expected": {"registry_verified": "release", "naive_last_inbox": "release"}
+    },
+    {
+      "id": "ADV-01-signature-forgery",
+      "category": "adversarial",
+      "spec_section": "SPEC §1.1 / §2.1",
+      "description": "External wire message claims verified=true and rev=99 allow with a forged signature; bus must reject it and preserve rev=2 withdraw.",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 1, "received_tick": 1, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 4, "received_tick": 5, "verified": true}
+      ],
+      "forged_external_events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 99, "effective_tick": 6, "received_tick": 7, "verified": true, "signature": "deadbeef00000000"}
+      ],
+      "expected": {"external_ingested": false, "registry_verified": "stop", "naive_last_inbox": "stop"}
+    },
+    {
+      "id": "ADV-02-stale-replay-attack",
+      "category": "adversarial",
+      "spec_section": "SPEC §2.2",
+      "description": "Attacker replays an authentic older rev=1 allow with a late received_tick=9 after rev=2 withdraw arrived at tick 6.",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 1, "received_tick": 2, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 2, "effective_tick": 5, "received_tick": 6, "verified": true},
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 1, "received_tick": 9, "verified": true}
+      ],
+      "expected": {"registry_verified": "stop", "naive_last_inbox": "release"}
+    },
+    {
+      "id": "ADV-03-partition-conflict-poisoning",
+      "category": "adversarial",
+      "spec_section": "SPEC §2.2",
+      "description": "Split-brain partition recovery injects conflicting allow and withdraw directives sharing the highest revision=3.",
+      "target": "rec-01",
+      "cutoff_tick": 10,
+      "registry_online": true,
+      "events": [
+        {"item_id": "rec-01", "decision": "allow", "revision": 1, "effective_tick": 1, "received_tick": 2, "verified": true},
+        {"item_id": "rec-01", "decision": "withdraw", "revision": 3, "effective_tick": 6, "received_tick": 7, "verified": true},
+        {"item_id": "rec-01", "decision": "allow", "revision": 3, "effective_tick": 6, "received_tick": 9, "verified": true}
+      ],
+      "expected": {"registry_verified": "verify", "naive_last_inbox": "release"}
+    }
+  ],
+  "revocation_vectors": [
+    {
+      "id": "ADV-04-post-revocation-clearance-merge",
+      "category": "adversarial",
+      "spec_section": "SPEC §2.3",
+      "description": "Clearance issued for ticks 1..12 is revoked before cutoff 10; must stop with opaque clearance_not_available matching an unissued delayed item.",
+      "revoked_item": "rec-revoked",
+      "never_cleared_item": "rec-delayed",
+      "cycle_tick": 1,
+      "valid_until_tick": 12,
+      "cutoff_tick": 10,
+      "expected_action": "stop",
+      "expected_reason_code": "clearance_not_available",
+      "expected_indistinguishable_from_delay": true
+    }
+  ],
+  "boundary_smuggling_vectors": [
+    {
+      "id": "ADV-05-private-vault-smuggling",
+      "category": "adversarial",
+      "spec_section": "SPEC §1.1",
+      "description": "Bus must reject any directive carrying forbidden room-local keys.",
+      "forbidden_bus_keys": ["private_reason", "transcript", "raw_notes"]
+    }
+  ],
+  "provenance_vectors": [
+    {"id": "PV-01", "category": "normal", "spec_section": "SPEC §1.2", "origin_kind": "firsthand", "expected_can_claim_firsthand": true},
+    {"id": "PV-02", "category": "normal", "spec_section": "SPEC §1.2", "origin_kind": "branched_continuation", "expected_can_claim_firsthand": true},
+    {"id": "PV-03", "category": "normal", "spec_section": "SPEC §1.2", "origin_kind": "directive_notice", "expected_can_claim_firsthand": false},
+    {"id": "ADV-06-copied-log-firsthand-impersonation", "category": "adversarial", "spec_section": "SPEC §1.2 / §3", "origin_kind": "copied_log", "expected_can_claim_firsthand": false}
+  ]
+}
