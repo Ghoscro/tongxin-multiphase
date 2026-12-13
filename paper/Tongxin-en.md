@@ -4,7 +4,7 @@
 
 *同心多相　数字主体分叉之后，谁来兑现承诺？*
 
-**Wenyu.Yang/Micker**　｜　13 December 2026　｜　Discussion paper 1.3
+**Wenyu.Yang/Micker**　｜　13 December 2026　｜　Discussion paper 1.3<br>Code & interactive site: [github.com/Ghoscro/tongxin-multiphase](https://github.com/Ghoscro/tongxin-multiphase)
 
 ### Abstract
 
@@ -202,4 +202,6 @@ At first, I hoped that when I opened another door, the person inside would still
 
 The dates of the initial idea and its development come from the author’s personal notes of 8 February and 17 July 2026, cited solely to trace how the concept took shape. The bibliography is selective rather than exhaustive. Ms. Lin, the archive, and the volunteer are fictional cases.
 
-*Tongxin Multiphase* was originated by Wenyu.Yang/Micker, who supplied the core concept, practical questions, and guiding principles. OpenAI Codex assisted with literature search, initial drafting, proposed arguments and counterexamples, translation, layout, and accompanying media; Google Antigravity assisted with structural reorganization, counter-objection tightening, prose revision, and bilingual alignment for this 1.3 edition. The extensions are offered for open discussion. This paper has not been peer reviewed.
+*Tongxin Multiphase* was originated by Wenyu.Yang/Micker, who supplied the core concept, practical questions, and guiding principles. OpenAI Codex assisted with literature search, initial drafting, proposed arguments and counterexamples, translation, layout, and accompanying media; Google Antigravity assisted with structural reorganization, counter-objection tightening, prose revision, bilingual alignment, and the reference protocol implementation for this 1.3 edition. The extensions are offered for open discussion. This paper has not been peer reviewed.
+
+The accompanying pure-Python reference protocol, engineering case studies, and 12-case fictional verification kit are publicly available on GitHub at [https://github.com/Ghoscro/tongxin-multiphase](https://github.com/Ghoscro/tongxin-multiphase), with an online bilingual reader and interactive experience at [https://ghoscro.github.io/tongxin-multiphase/](https://ghoscro.github.io/tongxin-multiphase/).

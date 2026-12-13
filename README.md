@@ -52,6 +52,9 @@ python -m unittest discover -s tests -v
 
 ## What’s Inside / 仓库导航
 
+- **Online Interactive Reader (GitHub Pages)**: [https://ghoscro.github.io/tongxin-multiphase/](https://ghoscro.github.io/tongxin-multiphase/)
+- **Source Repository**: [https://github.com/Ghoscro/tongxin-multiphase](https://github.com/Ghoscro/tongxin-multiphase)
+
 | Path | Description |
 | :--- | :--- |
 | [`paper/Tongxin-zh.pdf`](paper/Tongxin-zh.pdf) · [`paper/Tongxin-zh.md`](paper/Tongxin-zh.md) | 《同心多相》讨论稿 1.3 中文版（10 页出版级 PDF + Markdown 源稿） |
@@ -80,12 +83,14 @@ python -m unittest discover -s tests -v
 ## Cite This Work / 引用方式
 
 ```bibtex
-@unpublished{Yang2026Tongxin,
-  author = {Yang, Wenyu},
-  title  = {{Tongxin Multiphase}: Who Keeps a Promise When a Digital Agent Branches?},
-  year   = {2026},
-  month  = dec,
-  note   = {Discussion paper 1.3. Author byline: Wenyu.Yang/Micker. Chinese and English versions}
+@misc{Yang2026Tongxin,
+  author       = {Yang, Wenyu},
+  title        = {{Tongxin Multiphase}: Who Keeps a Promise When a Digital Agent Branches?},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/Ghoscro/tongxin-multiphase}},
+  url          = {https://github.com/Ghoscro/tongxin-multiphase},
+  note         = {Discussion paper 1.3. Author byline: Wenyu.Yang/Micker. Chinese and English versions}
 }
 ```
 

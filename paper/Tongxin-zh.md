@@ -4,7 +4,7 @@
 
 *Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches?*
 
-**Wenyu.Yang/Micker**　｜　2026 年 12 月 13 日　｜　讨论稿 1.3
+**Wenyu.Yang/Micker**　｜　2026 年 12 月 13 日　｜　讨论稿 1.3<br>开源代码与互动站：[github.com/Ghoscro/tongxin-multiphase](https://github.com/Ghoscro/tongxin-multiphase)
 
 ### 摘要
 
@@ -202,4 +202,6 @@ A father dies after writing a farewell letter; the digital assistant that sat be
 
 文中 2 月与 7 月的时间依据作者留存的 2026 年 2 月 8 日构想笔记和 7 月 17 日哲学复盘，仅用于交代理念的形成过程。文献按论证需要选取，未作穷尽性检索。林女士、档案馆及志愿者均为思想实验中的虚构人物与场景。
 
-“同心多相”的构想由 Wenyu.Yang/Micker 提出，作者提供原始构想、实践问题与核心原则。OpenAI Codex 协助初稿检索、起草、推论与反例构造、翻译、排版及配套素材制作；Google Antigravity 协助本版（1.3）的结构重排、反驳补强、语言润色与中英校对。文中的延伸推论供公开讨论，本稿尚未经同行评议。
+“同心多相”的构想由 Wenyu.Yang/Micker 提出，作者提供原始构想、实践问题与核心原则。OpenAI Codex 协助初稿检索、起草、推论与反例构造、翻译、排版及配套素材制作；Google Antigravity 协助本版（1.3）的结构重排、反驳补强、语言润色、中英校对与参考协议实现。文中的延伸推论供公开讨论，本稿尚未经同行评议。
+
+本文配套纯 Python 参考协议、程序逻辑案例与 12 个虚构案卷离线复验套件开源发布于 GitHub：[https://github.com/Ghoscro/tongxin-multiphase](https://github.com/Ghoscro/tongxin-multiphase)，在线双语阅读与互动体验页见 [https://ghoscro.github.io/tongxin-multiphase/](https://ghoscro.github.io/tongxin-multiphase/)。
