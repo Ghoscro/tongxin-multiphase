@@ -5,9 +5,9 @@
   "metadata": {
     "component": {
       "type": "library",
-      "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
+      "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.1",
       "name": "tongxin-multiphase",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": "Wenyu.Yang/Micker",
       "licenses": [
         {
@@ -36,6 +36,17 @@
       "name": "python-standard-library",
       "version": ">=3.10",
       "description": "Zero third-party runtime dependencies; core protocol, verification replay, conformance tests, and benchmark scorer use Python standard library only."
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:.zenodo.json",
+      "name": ".zenodo.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc73f4b2a38d53a5a004aae83bc58261f8fc3644a840f5e8ba2d3594f41dce3a"
+        }
+      ]
     },
     {
       "type": "file",
@@ -165,7 +176,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4a36d43fc34846b059a6d1ec9a1a6d1b83c6e81135756a2dcbb1fb952452e31e"
+          "content": "08599caf1cfd9c2be85327b972d181c5637c0a0fa49a280c140fceb318abab18"
         }
       ]
     },
@@ -187,7 +198,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e39ac57abadf5127f988253805fdaca5f94b196dd46d0b9583b646254360f01b"
+          "content": "84e891b94b6a1e66440489b648feb8565eed6894f5f23beae6fdbf45906a651f"
         }
       ]
     },
@@ -282,7 +293,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
+      "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.1",
       "dependsOn": [
         "runtime:python-stdlib"
       ]

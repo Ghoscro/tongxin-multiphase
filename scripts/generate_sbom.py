@@ -32,6 +32,7 @@ INVENTORY_GLOBS = (
     "SPEC.md",
     "THREAT_MODEL.md",
     "SECURITY.md",
+    ".zenodo.json",
 )
 
 
@@ -77,9 +78,9 @@ def build_sbom() -> dict:
         "metadata": {
             "component": {
                 "type": "library",
-                "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
+                "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.1",
                 "name": "tongxin-multiphase",
-                "version": "2.0.0",
+                "version": "2.0.1",
                 "author": "Wenyu.Yang/Micker",
                 "licenses": [
                     {"license": {"id": "MIT"}},
@@ -93,7 +94,7 @@ def build_sbom() -> dict:
         "components": components,
         "dependencies": [
             {
-                "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
+                "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.1",
                 "dependsOn": ["runtime:python-stdlib"],
             }
         ],

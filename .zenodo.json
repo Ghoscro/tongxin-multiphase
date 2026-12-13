@@ -1,0 +1,39 @@
+{
+  "title": "Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches? (Discussion Paper, Formal Spec, Reference Protocol & 720-Trial Pre-Registered Empirical Benchmark)",
+  "upload_type": "software",
+  "description": "A bilingual (Chinese/English) philosophy discussion paper, formal wire and state-machine specification (SPEC.md), adversarial conformance suite, zero-dependency Python reference protocol, and pre-registered 720-trial empirical evaluation across 5 real LLMs from 3 families (Qwen-3, DeepSeek, MiniMax) examining federated memory, epistemic provenance, consent-revocation safety under network partitions, and anti-lock-in craft inheritance when digital agents branch. Core 24-character principle: Shared values, federated memory; room to branch, convergence when it counts; freedom to grow, and craft inherited across branches.",
+  "creators": [
+    {
+      "name": "Yang, Wenyu",
+      "affiliation": "Independent Researcher (Wenyu.Yang/Micker)"
+    }
+  ],
+  "keywords": [
+    "Tongxin Multiphase",
+    "federated memory",
+    "multi-agent AI",
+    "epistemic provenance",
+    "personal identity",
+    "branching agents",
+    "privacy",
+    "consent revocation",
+    "eventual consistency",
+    "pre-registered benchmark"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://ghoscro.github.io/tongxin-multiphase/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Ghoscro/tongxin-multiphase",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Author byline: Wenyu.Yang/Micker. Dual-licensed: source code MIT, papers/specs/datasets/media CC BY 4.0. Pre-registration frozen at tag v1.3.1 prior to real-LLM trials."
+}

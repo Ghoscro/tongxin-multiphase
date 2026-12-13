@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you reference Tongxin Multiphase or use the reference protocol, please cite it as below."
 type: software
 title: "Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches?"
-version: "2.0.0"
-date-released: "2026-12-13"
+version: "2.0.1"
+date-released: "2026-12-14"
 repository-code: "https://github.com/Ghoscro/tongxin-multiphase"
 url: "https://ghoscro.github.io/tongxin-multiphase/"
 authors:
