@@ -5,9 +5,9 @@
   "metadata": {
     "component": {
       "type": "library",
-      "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+      "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
       "name": "tongxin-multiphase",
-      "version": "1.3.1",
+      "version": "2.0.0",
       "author": "Wenyu.Yang/Micker",
       "licenses": [
         {
@@ -105,6 +105,39 @@
     },
     {
       "type": "file",
+      "bom-ref": "file:experiments/results/v2.0.0/EMPIRICAL_REPORT.md",
+      "name": "experiments/results/v2.0.0/EMPIRICAL_REPORT.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d2a5eb683b03a6c13be7f8c320cac09e0e4e27344826c758547904e41eefb2bd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:experiments/results/v2.0.0/observations.csv",
+      "name": "experiments/results/v2.0.0/observations.csv",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be72a504dc73c077cbfa75fb4f6bbb4c47b9b78e6f02ac1be832097823d26507"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:experiments/results/v2.0.0/raw_responses.jsonl",
+      "name": "experiments/results/v2.0.0/raw_responses.jsonl",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f9913a2f1b5463a4e4110e3c0496bec5be9872f636647742d68cc610547a6b58"
+        }
+      ]
+    },
+    {
+      "type": "file",
       "bom-ref": "file:experiments/run_benchmark.py",
       "name": "experiments/run_benchmark.py",
       "hashes": [
@@ -132,7 +165,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5b21d1423a278a019f903c1b0836e96c5e673e4ef64dda284be469ca5d29533d"
+          "content": "9e3480560663d67888965a4c3fe5970fd1886490bacacc68eadfa8dfa4aec4b2"
         }
       ]
     },
@@ -154,7 +187,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "50c3843a8bfa716f8c9c21c35949786271e2b799e1a7bdcefcc5850418ad7082"
+          "content": "e39ac57abadf5127f988253805fdaca5f94b196dd46d0b9583b646254360f01b"
         }
       ]
     },
@@ -249,7 +282,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+      "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
       "dependsOn": [
         "runtime:python-stdlib"
       ]

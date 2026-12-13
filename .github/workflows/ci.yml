@@ -29,3 +29,5 @@ jobs:
         run: python verify/replay.py
       - name: Dry-run pre-registered 48-card harness (mock)
         run: python experiments/run_benchmark.py --provider mock --out /tmp/tongxin_mock_eval
+      - name: Reproduce v2.0.0 720-trial empirical stats
+        run: python experiments/score_runs.py --input experiments/results/v2.0.0/observations.csv --output /tmp/repro_v2_obs.csv --report-md /tmp/repro_v2.md

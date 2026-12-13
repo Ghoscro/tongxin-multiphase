@@ -21,6 +21,9 @@ INVENTORY_GLOBS = (
     "examples/*.py",
     "experiments/*.py",
     "experiments/*.md",
+    "experiments/results/v2.0.0/observations.csv",
+    "experiments/results/v2.0.0/raw_responses.jsonl",
+    "experiments/results/v2.0.0/EMPIRICAL_REPORT.md",
     "spec/*.json",
     "verify/replay.py",
     "verify/cases.json",
@@ -77,9 +80,9 @@ def build_sbom() -> dict:
         "metadata": {
             "component": {
                 "type": "library",
-                "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+                "bom-ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
                 "name": "tongxin-multiphase",
-                "version": "1.3.1",
+                "version": "2.0.0",
                 "author": "Wenyu.Yang/Micker",
                 "licenses": [
                     {"license": {"id": "MIT"}},
@@ -93,7 +96,7 @@ def build_sbom() -> dict:
         "components": components,
         "dependencies": [
             {
-                "ref": "pkg:github/Ghoscro/tongxin-multiphase@1.3.1",
+                "ref": "pkg:github/Ghoscro/tongxin-multiphase@2.0.0",
                 "dependsOn": ["runtime:python-stdlib"],
             }
         ],
