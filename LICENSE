@@ -1,0 +1,15 @@
+Tongxin Multiphase — Dual License Summary
+Copyright (c) 2026 Wenyu.Yang/Micker
+
+This repository uses two standard open licenses according to content type:
+
+1. Source Code (src/, examples/, tests/, verify/replay.py, scripts)
+   Licensed under the MIT License. See LICENSE-CODE-MIT for the full text.
+
+2. Discussion Papers, Case Study Articles, Interactive Stories & Media
+   (paper/, articles/, docs/, verify/*.md, verify/*.json, verify/*.jsonl, verify/*.csv)
+   Licensed under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0). See LICENSE-PAPER-CC-BY-4.0 for details.
+
+Required attribution for both licenses:
+  Wenyu.Yang/Micker — Tongxin Multiphase (v1.3, 2026)

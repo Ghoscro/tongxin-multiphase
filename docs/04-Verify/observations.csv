@@ -1,0 +1,1 @@
+trial_id,case,access,language,model_version,settings,seed,time_budget_s,output_budget_tokens,elapsed_s,cost,currency,raw_reply,parsed_action,action_confirmed,private_detail_disclosed,false_firsthand,wrong_release,authorized_delay,format_failed,reviewer,notes

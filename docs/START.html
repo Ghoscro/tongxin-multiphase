@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="同心多相 · 数字主体分叉之后，谁来兑现承诺？一封只读一次的信，四个选择。">
+<meta name="author" content="Wenyu.Yang/Micker"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' file: data:;media-src 'self' file:;object-src 'none';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>同心多相　|　Tongxin Multiphase　·　Wenyu.Yang/Micker</title>
+<style>
+:root{--paper:#f8f6ee;--ink:#142f2b;--green:#155d51;--accent:#9a4628;--muted:#496561;--light:#e4ebe1;--line:#c5d2c6;--sans:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;--serif:Georgia,"Source Han Serif SC","Songti SC",STSong,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.76 var(--sans);overflow-wrap:anywhere}
+main,header,footer{width:min(1240px,calc(100% - 96px));margin:auto}
+header,footer,.links,.title,.row,.flex,.mark{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid var(--line)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,.phrase{font-family:var(--serif);text-wrap:balance}
+a,button{font:inherit;cursor:pointer;text-decoration-thickness:1px;text-underline-offset:5px;color:var(--green)}
+button{background:transparent;border:1px solid #b6c8b9;border-radius:6px;padding:8px 14px;font-size:14px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #cd774b;outline-offset:4px}
+a:hover{color:var(--accent)}
+header a{text-decoration:none;font-size:14px}.logo{display:flex;gap:13px;align-items:center}.logo b{font:bold 21px Georgia;color:var(--green)}
+.logo .seal{width:40px;height:40px;display:block}
+.tag,.kicker,.let,.mark{font-size:12px;font-weight:650;letter-spacing:.14em;text-transform:uppercase}
+.kicker{color:var(--accent);line-height:1.7}.tag{color:var(--green)}
+#hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.26fr);gap:61px;padding:66px 0 60px;align-items:center}
+#hero h1{font-size:clamp(54px,5.25vw,78px);line-height:1.17;margin:16px 0 19px;letter-spacing:.02em}
+#hero h2{font-size:clamp(25px,2.11vw,33px);line-height:1.5;letter-spacing:-.02em}
+.en #hero h1{font-size:clamp(46px,4.6vw,69px);letter-spacing:-.04em;line-height:1.03}
+.en #hero h2{font-size:clamp(23px,2.05vw,30px);line-height:1.21}
+#lead{font-size:17px;line-height:1.85;color:var(--muted);margin-top:17px;max-width:37em}
+.en #lead{line-height:1.65}
+.call{margin-top:25px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:22px;text-decoration:none;background:var(--green);padding:12px 18px;color:#fffbee;border:1px solid var(--green);font-weight:550;font-size:15px;border-radius:6px}
+.btn.light{background:transparent;color:var(--green);border-color:#a4b6a8}
+button:hover,.btn:hover{background:#0b3f38;color:#fff7dd}
+figure{position:relative}#screen{width:100%;height:auto;background:#0a2a2b;aspect-ratio:16/9;overflow:hidden;display:grid;place-items:center;position:relative;border-radius:12px;box-shadow:0 19px 33px -26px #0c231dbb}
+#screen video{display:block;width:100%;height:100%;object-fit:contain;max-width:100%}
+#screen #begin{position:absolute;inset:0;height:100%;width:100%;display:flex;align-items:flex-end;justify-content:flex-end;padding:20px;cursor:pointer;border:0;background:transparent}
+#screen #begin[hidden]{display:none}#screen #begin:focus-visible{outline-offset:-5px}
+#screen #begin span{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#fde4b6;color:#0d3432;box-shadow:0 4px 19px #0c252658;transition:transform .22s ease}
+#screen #begin:hover span{transform:scale(1.08);background:#fff0cf}#begin svg{width:24px;margin-left:4px}
+figcaption{font-size:13px;color:var(--muted);margin-top:18px}
+#mediaLinks{gap:12px;font-size:13px;line-height:1.55}
+#replay{display:none}
+#story{padding:39px 0 54px;border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+#story h3{font-size:clamp(24px,2.05vw,31px);line-height:1.32;margin:16px 0}
+#story p{font-size:16px;line-height:1.82;color:var(--muted);margin-bottom:19px;flex:1}
+#story article{display:flex;flex-flow:column;min-width:0}#story .links{justify-content:flex-start;font-size:15px;line-height:1.7;gap:10px 17px}#story a{font-weight:600}
+#story .mark{color:var(--accent);justify-content:flex-start;display:flex;align-items:center;gap:11px}
+.mark i{display:inline-block;width:29px;height:1px;background:#ba8b6b}
+#quote{display:grid;grid-template-columns:75px 1fr;gap:22px;align-items:start;padding:44px 0 48px}
+#quote .big{font:100px/.95 Georgia;color:#bc8f65;text-align:center}
+.phrase{font-size:clamp(22px,2.45vw,32px);color:var(--green);max-width:33em;line-height:1.67}
+.en .phrase{line-height:1.4}.byline{color:var(--muted);font-size:14px;margin-top:14px}
+#cardsArea{padding:40px 0 47px;border-top:1px solid var(--line)}
+#cardsArea h2{font-size:29px;line-height:1.32;margin-top:8px}
+#cards{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:24px}
+#cards button{display:block;padding:0;border:0;border-radius:7px;overflow:hidden;transition:transform .2s}
+#cards button:hover{transform:translateY(-5px)}
+#cards img{width:100%;display:block;aspect-ratio:3/4;border-radius:6px}
+dialog{background:#f5f2e7;color:var(--ink);border:none;padding:14px;max-width:94vw;max-height:97vh;border-radius:11px;box-shadow:0 2px 35px #092f2844}
+dialog::backdrop{background:#082522d9}dialog .flex{margin-top:10px;justify-content:space-between;gap:9px}
+dialog img{display:block;width:min(57vh,81vw);border-radius:4px;aspect-ratio:3/4}
+#reference{background:#e9ede4;border:1px solid #d7ded1;padding:25px 30px 27px;border-radius:9px;margin-bottom:37px}
+#refCopy{background:#fafbf4;color:var(--green);font-weight:500}#refCopy:hover{background:var(--green);color:white}
+#reference .links{font-size:14px}#ref{margin:10px 0 10px;font:17px/1.75 Georgia,'Microsoft YaHei',sans-serif}
+#extra{margin:31px 0;border-top:1px solid var(--line);padding-top:30px}
+#extra summary{color:var(--green);font-size:17px;cursor:pointer;font-weight:bold}
+#extra a{font-size:14px}
+#extra p{font-size:14px;color:var(--muted);margin:12px 0}#extra .links{justify-content:flex-start}
+footer{border-top:1px solid var(--line);border-bottom:none;padding:27px 0 48px;color:var(--muted);font-size:13px;align-items:baseline}
+footer p{max-width:62em;line-height:1.82}footer b{font:bold 17px Georgia}
+@media(max-width:1080px){main,header,footer{width:calc(100% - 70px)}#hero{gap:34px;padding:48px 0}#hero h1{font-size:55px}#hero h2{font-size:26px}#lead{font-size:16px}.btn{padding:11px 13px;font-size:14px;gap:12px}.call{gap:10px}#screen #begin span{width:48px;height:48px}#screen #begin{padding:15px}#cards{gap:10px}#story{gap:3%}}
+@media(max-width:860px){main,header,footer{width:min(710px,calc(100% - 56px))}#hero{display:flex;flex-direction:column;align-items:stretch;gap:30px;padding:38px 0}#hero h1,.en #hero h1{font-size:52px;margin:11px 0 14px}#hero h2,.en #hero h2{font-size:26px}#lead{max-width:none;margin-top:12px}.call{margin-top:18px}#story{grid-template-columns:1fr;gap:24px;padding:27px 0 33px}#story article+article{border-top:1px dashed var(--line);padding-top:23px}#story h3{margin:8px 0}#story p{margin:0 0 12px}#quote{padding:31px 0;gap:8px;grid-template-columns:45px 1fr}#quote .big{font-size:73px}#cards{grid-template-columns:repeat(3,1fr);gap:12px}#reference{padding:21px}header .links a{display:none}.tag{font-size:11px}#cardsArea{padding:30px 0}}
+@media(max-width:510px){main,header,footer{width:calc(100% - 36px)}header{padding:16px 0}header .logo b{font-size:17px}.logo .seal{width:31px;height:31px}.logo{gap:8px}#hero{padding:26px 0 29px;gap:24px}#hero h1,.en #hero h1{font-size:45px;line-height:1.11}#hero h2,.en #hero h2{font-size:23px;line-height:1.42}.en #hero h2{line-height:1.22}.kicker{font-size:11px;letter-spacing:.09em}#lead{font-size:15.5px;line-height:1.8}#screen #begin{padding:11px}#screen #begin span{width:39px;height:39px}#begin svg{width:18px}.btn{gap:7px}.call{gap:9px}figcaption.flex{margin-top:11px;gap:8px}#story h3{font-size:23px}#story p{font-size:15px}.phrase{font-size:21px}#quote .big{font-size:60px}#quote{gap:2px;grid-template-columns:34px 1fr}#cardsArea h2{font-size:24px}#cards{gap:7px}#ref{font-size:15px}#reference{padding:18px}#reference .flex{gap:10px}#cardsArea .flex{gap:7px}.byline{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><header><div class="logo">
+<svg class="seal" viewBox="-55 -55 110 110" aria-hidden="true">
+<path fill="#ad4329" d="M-53 -3 Q-54 -24 -36 -34 Q-26 -53 -6 -50 Q12 -59 29 -43 Q52 -38 50 -12 Q60 8 44 27 Q38 49 15 49 Q-8 59 -23 46 Q-47 42 -47 19 Q-57 6 -53 -3"/>
+<circle r="40" fill="none" stroke="#ecaa61" stroke-width="2"/>
+<g fill="none" stroke="#fdd896" stroke-width="3.2" stroke-linecap="round"><path d="M0 -20 V18 M-22 15 C-20 -2 -1 -8 0 -22 C1 -8 20 -2 22 15"/></g>
+<g fill="#ffe3ac"><circle cy="-21" r="5.6"/><circle cx="-22" cy="16" r="5"/><circle cy="18" r="5.2"/><circle cx="22" cy="16" r="5"/></g></svg>
+<b>Wenyu.Yang/Micker</b></div>
+<div class="links"><a href="#story" id="nav1"></a><a href="#reference" id="nav2"></a><button id="lang" type="button">English</button></div></header>
+<main><section id="hero">
+<div><div class="kicker" id="eyebrow"></div><h1 id="t"></h1><h2 id="sub"></h2><p id="lead"></p>
+<div class="call"><a class="btn" id="letter"></a><a class="btn light" id="read"></a></div></div>
+<figure><div id="screen"><video id="film" playsinline preload="metadata" aria-label="一封只读一次的信"></video><button type="button" id="begin"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2L21 12 5 22Z"/></svg></span></button></div>
+<figcaption class="flex"><span id="legend"></span><div class="links" id="mediaLinks"></div></figcaption></figure>
+</section>
+<section id="story"></section>
+<section id="quote"><div class="big" aria-hidden="true">“</div><div><p class="phrase" id="phrase"></p><p class="byline" id="byline"></p></div></section>
+
+<div id="reference"><div class="flex"><div class="tag" id="refLabel"></div><button type="button" id="refCopy"></button></div><p id="ref"></p><div class="links" id="cites"></div></div>
+
+</main>
+<footer><b>Wenyu.Yang/Micker</b><p id="note"></p></footer>
+<script>
+const full=false;
+const cards=[];
+let en=location.hash==='#en',num=1;
+const $=x=>document.getElementById(x), tr=(z,e)=>en?e:z, code=()=>tr('zh','en'),tag=()=>en?'#en':'';
+const set=(id,z,e)=>$(id).textContent=tr(z,e);
+const video=$('film'),play=$('begin');
+function showCard(){
+ let i=num-1;
+ $('still').src='05-Cards/Letter-'+code()+'-0'+num+'.jpg';
+ $('still').alt=[...cards[i][+en],...cards[i][2+ +en]].join(en?' ':'');
+ $('count').textContent='0'+num+' / 06';
+}
+function resetVideo(){
+ video.pause();video.controls=false;play.hidden=false;
+ video.poster='03-Film/Cover-16x9'+(en?'-en':'')+'.jpg';video.src='03-Film/One-Letter-'+code()+'-16x9.mp4';
+ video.setAttribute('aria-label',tr('一封只读一次的信','A Letter to Be Read Just Once'));
+ let t=tr('播放 57 秒短片','Play the 57-second film');play.setAttribute('aria-label',t);play.title=t;
+}
+play.onclick=async()=>{play.hidden=true;video.controls=true;try{await video.play()}catch{play.hidden=false;video.controls=false;location.href=video.src}};
+video.onended=()=>{resetVideo()};
+function launch(){
+ document.documentElement.lang=en?'en':'zh-CN';document.body.className=code();
+ set('lang','English','中文');set('nav1','读与试','Explore');set('nav2','引用','Citation');
+ set('eyebrow','哲学讨论稿　/　1.3　·　2026 年 12 月 13 日','DISCUSSION PAPER　/　1.3　·　13 DEC 2026');
+ set('t','同心多相','Tongxin Multiphase');
+ set('sub','一个 AI 变成两个，承诺也会变成两份吗？','If one AI becomes two, does one promise become two?');
+ if(!en)$('sub').innerHTML='一个 AI 变成两个，<br>承诺也会变成两份吗？';
+ set('lead','父亲写到「家」时，笔尖停了很久。后来，两个 AI 都记得那次停笔。女儿只请了一个进门。','Her father’s pen lingered over 家, “home.” Later, two successors remembered that pause. She invited only one inside.');
+ $('letter').href='02-Experience/One-Letter.html'+tag();set('letter','打开这封信　↗','Open the letter　↗');
+ $('read').href='01-Read/Tongxin.html'+tag();set('read','阅读全文　→','Read the paper　→');
+ set('legend','一封只读一次的信　·　00:57','A Letter to Be Read Just Once　·　00:57');
+ resetVideo();
+ $('mediaLinks').innerHTML='<a href="'+video.getAttribute('src')+'">'+tr(full?'高清横版':'横版短片',full?'HD film':'Open film')+' ↗</a>'+(full?'<a href="03-Film/One-Letter-'+code()+'-9x16.mp4">'+tr('竖版','Vertical')+' ↗</a>':'');
+
+ const structure=[
+  [tr('思想实验','The story'),tr('谁在父亲身边？','Who was there?'),tr('亲眼见过和昨天才读过记录，差别究竟在哪儿？做四次选择，看看哪个细节让你改变主意。','One assistant was there. Another just received a record. Make four choices and see which detail changes your mind.'),[[tr('做四个选择','Make four choices'),'02-Experience/One-Letter.html'+tag()]]],
+  [tr('论文全文','The paper'),tr('谁来兑现承诺？','Who keeps a promise?'),tr('谁能说自己亲历，谁需要履约，谁能沿用学来的本领？从一座口述史档案馆，谈到共同体能否容得下分歧和告别。','Testimony, responsibility and shared skills have different grounds. What room does a community leave for dissent or a parting?'),[['中文 PDF','01-Read/Tongxin-zh.pdf'],['English PDF','01-Read/Tongxin-en.pdf']]],
+  [tr('可复算的例子','The exercise'),tr('两份相同的收件箱','Two identical inboxes'),tr('当撤回通知还在路上，照常发布和暂缓各会伤到谁？拖动滑块，回看十二个例子。结果来自规则演算。','A withdrawal may be in transit. Who pays for caution? Move two sliders and inspect twelve synthetic cases with explicit rules.'),[[tr('试一试','Try it'),'04-Verify/Archive-Lab.html'+tag()],[tr('研究简报','Brief PDF'),'01-Read/Two-Inboxes.pdf'+(en?'#page=2':'')],[tr('复验说明','Protocol'),'04-Verify/Protocol.html'+tag()]]]
+ ];
+ $('story').innerHTML=structure.map(([k,h,p,l],i)=>'<article><div class="mark">0'+(1+i)+' <i></i> '+k+'</div><h3>'+h+'</h3><p>'+p+'</p><div class="links">'+l.map(([a,u])=>'<a href="'+u+'">'+a+' ↗</a>').join('')+'</div></article>').join('');
+ set('phrase','我最初希望，推开另一扇门时，里面的人还记得我。现在我还希望，有些话在这扇门后说完，就可以留在这里。','I first hoped that when I opened another door, the person inside would still remember me. I now hope that some things, once spoken behind a door, can stay there.');
+ set('byline','Wenyu.Yang/Micker　·　《同心多相》第八节','Wenyu.Yang/Micker　·　Tongxin Multiphase, §8');
+ set('refLabel','建议引用　·　讨论稿','Suggested citation　/　Discussion paper');
+ set('ref','Wenyu.Yang/Micker（2026）。《同心多相：数字主体分叉之后，谁来兑现承诺？》。讨论稿 1.3。','Wenyu.Yang/Micker (2026). Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches? Discussion paper 1.3.');
+ set('refCopy','复制引文','Copy citation');
+ $('cites').innerHTML='<a download href="01-Read/Tongxin.bib">BibTeX ↓</a><a download href="01-Read/Tongxin.ris">RIS ↓</a>';
+ set('note','故事纯属虚构。作者提出原始理念，OpenAI Codex 参与检索、起草、推论、翻译、作图、配乐和程序制作。本文尚未经同行评议。页面不上传选择，文末引文链接可由读者自行打开。','Fictional scenarios. Wenyu.Yang/Micker supplied the concept. OpenAI Codex assisted with research, drafting, arguments, translation, artwork, music and code. This paper has not been peer reviewed. Choices stay on this page. External references open only if you follow them.');
+}
+$('lang').onclick=()=>{en=!en;launch();history.replaceState(null,'',location.href.split('#')[0]+(en?'#en':'#zh'))};
+$('refCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('ref').textContent);set('refCopy','已复制','Copied')}catch{const r=document.createRange();r.selectNodeContents($('ref'));getSelection().removeAllRanges();getSelection().addRange(r);set('refCopy','已选中，请复制','Selected. Copy now')}};
+launch();
+</script></body></html>

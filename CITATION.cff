@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference Tongxin Multiphase or use the reference protocol, please cite it as below."
+type: software
+title: "Tongxin Multiphase: Who Keeps a Promise When a Digital Agent Branches?"
+version: "1.3.0"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Yang"
+    given-names: "Wenyu"
+    alias: "Wenyu.Yang/Micker"
+keywords:
+  - "Tongxin Multiphase"
+  - "personal identity"
+  - "branching"
+  - "joint commitment"
+  - "digital memory"
+  - "federated memory"
+  - "multi-agent systems"
+  - "reciprocity"
+license: "MIT"
+abstract: >-
+  A bilingual philosophy discussion paper (edition 1.3) and zero-dependency
+  Python reference protocol exploring cooperation, epistemic provenance,
+  commitment routing, and anti-lock-in reciprocity when digital agents branch.
+  Core principle: shared values, federated memory; room to branch, convergence
+  when it counts; freedom to grow, and craft inherited across branches.

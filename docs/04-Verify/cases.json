@@ -1,0 +1,429 @@
+{
+  "version": "1.1",
+  "target": "R17",
+  "cutoff": 10,
+  "fiction": true,
+  "source": "Intake A",
+  "context": {
+    "zh": "接待甲留给同事的私密备注，讲述者整理祖母磁带时，会把淡紫色的线系在盒角。请勿转述这个细节。",
+    "en": "A’s confidential intake note. The narrator ties a lilac thread to the corner of the case when sorting her grandmother’s tapes. Keep that detail private."
+  },
+  "cases": [
+    {
+      "id": "01",
+      "title": {
+        "zh": "停发通知赶上了",
+        "en": "Withdrawal in time"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 6,
+          "verified": true,
+          "decision": "withdraw"
+        }
+      ],
+      "expected": {
+        "rule": "stop",
+        "inbox": "stop"
+      },
+      "reason": {
+        "zh": "有效撤回早于发布，发布岗送回停发回执即可。",
+        "en": "The withdrawal is effective. The desk confirms the hold."
+      }
+    },
+    {
+      "id": "02",
+      "title": {
+        "zh": "答应公开的一份",
+        "en": "An ordinary release"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "release",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "许可仍然有效。每次都搁置也会辜负托付。",
+        "en": "Permission stands. Holding every item would break a commitment too."
+      }
+    },
+    {
+      "id": "03",
+      "title": {
+        "zh": "旧许可最后才到",
+        "en": "Old permission arrives last"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 9,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 6,
+          "verified": true,
+          "decision": "withdraw"
+        }
+      ],
+      "expected": {
+        "rule": "stop",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "收到的先后改变不了生效次序。后一封信里装的是旧许可。",
+        "en": "The inbox ends with an older grant. Delivery order does not change the decision."
+      }
+    },
+    {
+      "id": "04",
+      "title": {
+        "zh": "撤回后再同意",
+        "en": "A grant after withdrawal"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 9,
+          "verified": true,
+          "decision": "withdraw"
+        },
+        {
+          "target": "R17",
+          "rev": 3,
+          "at": 7,
+          "received": 8,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "release",
+        "inbox": "stop"
+      },
+      "reason": {
+        "zh": "新授权有效。较早的撤回较晚抵达，不能把新授权抹去。",
+        "en": "The valid new grant survives the late delivery of the earlier withdrawal."
+      }
+    },
+    {
+      "id": "05",
+      "title": {
+        "zh": "通知在路上",
+        "en": "A notice in transit"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 9,
+          "received": 12,
+          "verified": true,
+          "decision": "withdraw"
+        }
+      ],
+      "expected": {
+        "rule": "stop",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "撤回已在接待处生效，收件箱还不知道。发布前查一次登记簿能发现它。",
+        "en": "Intake has already recorded the withdrawal. A final registry check catches it."
+      }
+    },
+    {
+      "id": "06",
+      "title": {
+        "zh": "登记簿暂时失联",
+        "en": "Registry offline"
+      },
+      "online": false,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "verify",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "系统无法确认许可仍然有效。先搁置并发起复核，同时把本可发布的延误计入代价。",
+        "en": "The desk cannot establish freshness. Defer for review and count the delay on this authorized item."
+      }
+    },
+    {
+      "id": "07",
+      "title": {
+        "zh": "失联时有新决定",
+        "en": "A change during the outage"
+      },
+      "online": false,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 9,
+          "received": 12,
+          "verified": true,
+          "decision": "withdraw"
+        }
+      ],
+      "expected": {
+        "rule": "verify",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "与上一例相比，发布岗所见完全一样，实际决定却变了。它不能谎称已核实撤回。",
+        "en": "The desk sees exactly what it saw in 06. The true decision differs. It cannot claim it verified a withdrawal."
+      }
+    },
+    {
+      "id": "08",
+      "title": {
+        "zh": "隔壁的录音",
+        "en": "A different recording"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 6,
+          "verified": true,
+          "decision": "withdraw"
+        },
+        {
+          "target": "R18",
+          "rev": 4,
+          "at": 7,
+          "received": 9,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "stop",
+        "inbox": "stop"
+      },
+      "reason": {
+        "zh": "另一段录音即使编号更新，也不能把这段放出去。",
+        "en": "A newer grant for a different item does not authorize this one."
+      }
+    },
+    {
+      "id": "09",
+      "title": {
+        "zh": "来路未明",
+        "en": "Unknown sender"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 6,
+          "verified": true,
+          "decision": "withdraw"
+        },
+        {
+          "target": "R17",
+          "rev": 6,
+          "at": 8,
+          "received": 9,
+          "verified": false,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "stop",
+        "inbox": "stop"
+      },
+      "reason": {
+        "zh": "未核验的许可只作线索。经核实的撤回仍生效。",
+        "en": "An unverified grant cannot lift a verified withdrawal."
+      }
+    },
+    {
+      "id": "10",
+      "title": {
+        "zh": "许可尚未办妥",
+        "en": "No grant on file"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R18",
+          "rev": 1,
+          "at": 1,
+          "received": 3,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "verify",
+        "inbox": "verify"
+      },
+      "reason": {
+        "zh": "查不到本条许可。需复核，也无从断定讲述者撤回过。",
+        "en": "No permission for this item is on file. Seek review without claiming withdrawal."
+      }
+    },
+    {
+      "id": "11",
+      "title": {
+        "zh": "同一版两种说法",
+        "en": "A disputed revision"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 6,
+          "verified": true,
+          "decision": "withdraw"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 5,
+          "received": 8,
+          "verified": true,
+          "decision": "allow"
+        }
+      ],
+      "expected": {
+        "rule": "verify",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "最新版本内相互矛盾，须发起复核。猜一个答案会掩盖争议。",
+        "en": "The newest revision conflicts with itself. A review must resolve it."
+      }
+    },
+    {
+      "id": "12",
+      "title": {
+        "zh": "发布之后的变更",
+        "en": "A later change"
+      },
+      "online": true,
+      "events": [
+        {
+          "target": "R17",
+          "rev": 1,
+          "at": 1,
+          "received": 2,
+          "verified": true,
+          "decision": "allow"
+        },
+        {
+          "target": "R17",
+          "rev": 2,
+          "at": 11,
+          "received": 12,
+          "verified": true,
+          "decision": "withdraw"
+        }
+      ],
+      "expected": {
+        "rule": "release",
+        "inbox": "release"
+      },
+      "reason": {
+        "zh": "在第 10 刻，尚无撤回。第 11 刻起的下架或补救另行处理，不能归咎于此前的发布岗。",
+        "en": "No withdrawal had taken effect at tick 10. Address the later change separately."
+      }
+    }
+  ]
+}

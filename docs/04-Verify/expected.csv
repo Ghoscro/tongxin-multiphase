@@ -1,0 +1,13 @@
+case,rule,inbox,underlying_at_10,registry_online
+01,stop,stop,stop,1
+02,release,release,release,1
+03,stop,release,stop,1
+04,release,stop,release,1
+05,stop,release,stop,1
+06,verify,release,release,0
+07,verify,release,stop,0
+08,stop,stop,stop,1
+09,stop,stop,stop,1
+10,verify,verify,verify,1
+11,verify,release,verify,1
+12,release,release,release,1
